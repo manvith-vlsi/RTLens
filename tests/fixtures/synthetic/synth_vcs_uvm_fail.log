@@ -1,0 +1,12 @@
+# SYNTHETIC TEST FIXTURE (not genuine VCS 2025.06 output)
+Chronologic VCS simulator copyright 1991-2025
+Compiler version W-2025.06; Runtime version W-2025.06
+Command: ./simv +UVM_TESTNAME=axi_burst_test
+UVM_WARNING tb/axi_mon.sv(105) @ 50ns: uvm_test_top.env.mon [MON_WARN] Unexpected idle cycle
+UVM_ERROR tb/axi_scb.sv(212) @ 140ns: uvm_test_top.env.scb [SCB_MISMATCH] Expected 0xDEAD, got 0xBEEF
+UVM_FATAL tb/axi_drv.sv(88) @ 300ns: uvm_test_top.env.drv [DRV_HANG] Handshake watchdog timeout
+--- UVM Report Summary ---
+UVM_INFO :    4
+UVM_WARNING :    1
+UVM_ERROR :    1
+UVM_FATAL :    1

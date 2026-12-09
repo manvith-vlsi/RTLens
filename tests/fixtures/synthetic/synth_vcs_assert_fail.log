@@ -1,0 +1,10 @@
+# SYNTHETIC TEST FIXTURE (not genuine VCS 2025.06 output)
+Chronologic VCS simulator copyright 1991-2025
+Compiler version W-2025.06; Runtime version W-2025.06
+UVM_INFO @ 0: reporter [RNTST] Running test fifo_overflow_test...
+"rtl/fifo.sv", 42: tb_top.dut.sva_no_overflow: started at 100ns failed at 120ns
+	Offending '(!full || !wr_en)'
+"rtl/fifo.sv", 42: Assertion tb_top.dut.sva_no_overflow failed at 120ns
+$finish at simulation time 200 ns
+V C S   S i m u l a t i o n   R e p o r t
+Time: 200 ns

@@ -1,0 +1,41 @@
+Warning-[LINX_KRNL] Unsupported Linux kernel
+  Linux kernel '7.0.0-30-generic' is not supported.
+  Supported versions are
+   Linux_aarch64: 4.*, 5.*
+   Linux_x86: 3.10*, 4.*, 5.*, 6.*
+   Ubuntu: 3.0*, 3.1*, 4.4*, 4.1*, and 5.*
+   Suse32: 3.0*, 3.12*, 4.*, and 5.*
+
+                         Chronologic VCS (TM)
+       Version X-2025.06-SP1_Full64 -- Wed Dec  9 13:45:57 2026
+
+                    Copyright (c) 1991 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file 'design.sv'
+Parsing design file 'testbench.sv'
+
+Error-[SE] Syntax error
+  Following verilog source has syntax error :
+  "testbench.sv", 4: token is 'logic'
+      logic y;
+           ^
+  SystemVerilog  keyword 'logic' is not expected to be used in this context.
+
+1 error
+CPU time: .532 seconds to compile
+Exit code expected: 0, received: 255
+Done

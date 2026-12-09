@@ -1,0 +1,5 @@
+# SYNTHETIC TEST FIXTURE (not genuine VCS 2025.06 output)
+Chronologic VCS simulator copyright 1991-2025
+Compiler version W-2025.06; Runtime version W-2025.06
+UVM_INFO @ 0: reporter [RNTST] Running test long_regression_test...
+UVM_INFO tb/seq.sv(30) @ 100ns: uvm_test_top.seq [SEQ] Sending packet 1

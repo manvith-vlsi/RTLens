@@ -1,0 +1,8 @@
+# SYNTHETIC TEST FIXTURE (not genuine VCS 2025.06 output)
+Chronologic VCS simulator copyright 1991-2025
+Compiler version W-2025.06
+Warning-[PCWM-W] Port connection width mismatch
+  "tb/top.sv", 14: port 'data_in' width is 8, connected width is 16
+Error-[UM] Undefined module
+  "tb/top.sv", 18: Module 'u_missing_fifo' is not defined.
+1 error

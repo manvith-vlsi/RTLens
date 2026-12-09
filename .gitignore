@@ -1,0 +1,25 @@
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Generated reports & local outputs
+reports/
+results/
+*.html
+
+# Private / proprietary logs and secrets
+*.log
+!tests/fixtures/**/*.log
+.env
+*.key
+*.pem

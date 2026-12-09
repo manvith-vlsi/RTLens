@@ -1,0 +1,9 @@
+# SYNTHETIC TEST FIXTURE (not genuine VCS 2025.06 output)
+Chronologic VCS simulator copyright 1991-2025
+Compiler version W-2025.06
+Parsing design file 'rtl/alu.sv'
+Error-[SE] Syntax error
+  Following verilog source has syntax error :
+  "rtl/alu.sv", 27: token is ';'
+1 error
+CPU time: .150 seconds to compile
