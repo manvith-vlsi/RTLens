@@ -241,3 +241,58 @@ def test_unscoped_verified_error_does_not_blindly_become_fail() -> None:
 
     assert result.status == RunStatus.INCONCLUSIVE
     assert len(result.conflicts) == 1
+
+
+def test_spi_scoreboard_pass_with_completion_evaluates_to_pass() -> None:
+    parsed = _base_parsed(
+        appears_complete=True,
+        findings=[
+            _make_finding("SPI_SCOREBOARD_PASS", FindingCategory.TEST_RESULT, Severity.INFO),
+        ],
+    )
+    result = evaluate_run_status(parsed)
+
+    assert result.status == RunStatus.PASS
+    assert "SPI_SCOREBOARD_PASS" in result.status_reason
+
+
+def test_runtime_fatal_overrides_spi_scoreboard_pass() -> None:
+    parsed = _base_parsed(
+        appears_complete=True,
+        findings=[
+            _make_finding("SPI_SCOREBOARD_PASS", FindingCategory.TEST_RESULT, Severity.INFO),
+            _make_finding("VCS_RUNTIME_FATAL", FindingCategory.RUNTIME, Severity.FATAL),
+        ],
+    )
+    result = evaluate_run_status(parsed)
+
+    assert result.status == RunStatus.FAIL
+    assert len(result.conflicts) == 1
+
+
+def test_compile_error_overrides_spi_scoreboard_pass() -> None:
+    parsed = _base_parsed(
+        appears_complete=True,
+        findings=[
+            _make_finding("SPI_SCOREBOARD_PASS", FindingCategory.TEST_RESULT, Severity.INFO),
+            _make_finding("VCS_COMP_ERROR", FindingCategory.COMPILATION, Severity.ERROR),
+        ],
+    )
+    result = evaluate_run_status(parsed)
+
+    assert result.status == RunStatus.FAIL
+    assert len(result.conflicts) == 1
+
+
+def test_uvm_error_or_fatal_prevents_pass_with_spi_scoreboard_pass() -> None:
+    for rule_id, sev in (("UVM_ERROR", Severity.ERROR), ("UVM_FATAL", Severity.FATAL)):
+        parsed = _base_parsed(
+            appears_complete=True,
+            findings=[
+                _make_finding("SPI_SCOREBOARD_PASS", FindingCategory.TEST_RESULT, Severity.INFO),
+                _make_finding(rule_id, FindingCategory.UVM, sev, provisional=True),
+            ],
+        )
+        result = evaluate_run_status(parsed)
+        assert result.status == RunStatus.INCONCLUSIVE
+        assert len(result.conflicts) == 1

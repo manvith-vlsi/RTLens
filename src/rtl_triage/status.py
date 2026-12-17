@@ -27,6 +27,13 @@ CONFIRMED_FAILURE_RULE_IDS: frozenset[str] = frozenset(
     }
 )
 
+VERIFIED_PASS_RULE_IDS: frozenset[str] = frozenset(
+    {
+        "TEST_EXPLICIT_PASS",
+        "SPI_SCOREBOARD_PASS",
+    }
+)
+
 
 def _is_verified_failure(finding: Finding) -> bool:
     return (
@@ -43,7 +50,7 @@ def _is_unscoped_error(finding: Finding) -> bool:
 
 
 def _is_verified_pass_marker(finding: Finding) -> bool:
-    return (not finding.provisional) and finding.rule_id == "TEST_EXPLICIT_PASS"
+    return (not finding.provisional) and finding.rule_id in VERIFIED_PASS_RULE_IDS
 
 
 def evaluate_run_status(parsed: ParsedLog) -> AnalysisResult:
@@ -153,9 +160,10 @@ def evaluate_run_status(parsed: ParsedLog) -> AnalysisResult:
 
     # 7. PASS: Explicit pass marker + normal completion + no errors/unknowns.
     else:
+        pass_rule_ids = ", ".join(sorted({f.rule_id for f in verified_passes}))
         status = RunStatus.PASS
         reason = (
-            "Passed: explicit pass marker (TEST_EXPLICIT_PASS) and normal VCS "
+            f"Passed: explicit pass marker ({pass_rule_ids}) and normal VCS "
             "completion markers present with no error/fatal findings or unknown failure-like lines."
         )
         key_evidence = verified_passes

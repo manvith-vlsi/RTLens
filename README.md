@@ -65,7 +65,7 @@ python -m pip install -e ".[dev]"
 
 | Status | Meaning |
 | :--- | :--- |
-| **`PASS`** | Normal VCS completion markers (`$finish` / VCS Simulation Report) and a verified `TEST_EXPLICIT_PASS` marker, with zero error/fatal findings and zero unrecognized suspicious messages. |
+| **`PASS`** | Normal VCS completion markers (`$finish` / VCS Simulation Report) and a verified pass marker (`TEST_EXPLICIT_PASS` or `SPI_SCOREBOARD_PASS`), with zero error/fatal findings and zero unrecognized suspicious messages. |
 | **`FAIL`** | At least one verified failure finding (`VCS_COMP_ERROR`, `VCS_RUNTIME_FATAL`, `RUNNER_EXIT_CODE`, or verified `TEST_EXPLICIT_FAIL`). Never overridden by `$finish` or `TEST_PASSED`. |
 | **`INCOMPLETE`** | A non-empty log lacking normal VCS completion markers, with no confirmed `FAIL`. An EDA Playground `Done` footer alone does not count as completion. |
 | **`INCONCLUSIVE`** | Empty log, missing explicit pass evidence, unrecognized suspicious messages, or unvalidated provisional error/fatal findings. |
@@ -80,6 +80,6 @@ python -m pip install -e ".[dev]"
 
 ## Current Limitations
 
-- **Verified vs. provisional rules:** `VCS_COMP_WARNING`, `VCS_COMP_ERROR`, `VCS_RUNTIME_FATAL`, `TEST_EXPLICIT_PASS`, and `RUNNER_EXIT_CODE` are validated against genuine VCS `X-2025.06-SP1_Full64` logs from EDA Playground. Rules for UVM diagnostics, SVA assertion failures, elaboration errors, and timeouts remain `provisional=True` until validated against genuine logs.
+- **Verified vs. provisional rules:** `VCS_COMP_WARNING`, `VCS_COMP_ERROR`, `VCS_RUNTIME_FATAL`, `TEST_EXPLICIT_PASS`, `SPI_SCOREBOARD_PASS`, and `RUNNER_EXIT_CODE` are validated against genuine VCS `X-2025.06-SP1_Full64` logs from EDA Playground (`SPI_SCOREBOARD_PASS` is `MEDIUM` confidence, scoped to `[SPI_SCOREBOARD] ... SPI SCOREBOARD PASSED ...`). Rules for UVM diagnostics, SVA assertion failures, elaboration errors, and timeouts remain `provisional=True` until validated against genuine logs.
 - **Comparison reliability:** When the current run is `INCOMPLETE` or `INCONCLUSIVE`, absent baseline failures are reported under `unverified_absent_failures` rather than `resolved_failures`, and overall reliability is marked `UNRELIABLE`.
 - **Two-stage matching:** Shifted source line numbers match only when a unique one-to-one candidate exists. Multi-candidate collisions remain unmatched and are reported in `ambiguous_matches`.

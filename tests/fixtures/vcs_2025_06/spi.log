@@ -1,0 +1,738 @@
+Warning-[LINX_KRNL] Unsupported Linux kernel
+  Linux kernel '7.0.0-30-generic' is not supported.
+  Supported versions are
+   Linux_aarch64: 4.*, 5.*
+   Linux_x86: 3.10*, 4.*, 5.*, 6.*
+   Ubuntu: 3.0*, 3.1*, 4.4*, 4.1*, and 5.*
+   Suse32: 3.0*, 3.12*, 4.*, and 5.*
+
+                         Chronologic VCS (TM)
+       Version X-2025.06-SP1_Full64 -- Thu Dec 17 12:03:12 2026
+
+                    Copyright (c) 1991 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/uvm.sv'
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/uvm_pkg.sv'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/uvm_macros.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/macros/uvm_version_defines.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/uvm_macros.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/macros/uvm_global_defines.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/uvm_macros.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/macros/snps_macros.svp'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/uvm_macros.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/macros/uvm_message_defines.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/uvm_macros.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/macros/uvm_phase_defines.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/uvm_macros.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/macros/uvm_object_defines.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/uvm_macros.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/macros/uvm_printer_defines.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/uvm_macros.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/macros/uvm_tlm_defines.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm1/uvm_tlm_imps.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/macros/uvm_tlm_defines.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/uvm_macros.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/macros/uvm_sequence_defines.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/uvm_macros.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/macros/uvm_callback_defines.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/uvm_macros.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/macros/uvm_reg_defines.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/uvm_macros.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/macros/uvm_deprecated_defines.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/uvm_macros.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/uvm_pkg.sv'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/dpi/uvm_dpi.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/dpi/uvm_hdl.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/dpi/uvm_dpi.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/dpi/uvm_svcmd_dpi.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/dpi/uvm_dpi.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/dpi/uvm_regex.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/dpi/uvm_dpi.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/uvm_pkg.sv'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_coreservice.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_version.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_object_globals.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_misc.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_object.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_pool.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_queue.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_factory.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_registry.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_spell_chkr.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_resource.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_resource_specializations.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_resource_db.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_config_db.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_printer.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_comparer.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_packer.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_links.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_tr_database.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_tr_stream.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_recorder.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_event_callback.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_event.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_barrier.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_callback.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/uvm_macros.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_callback.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_report_message.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_report_catcher.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_report_server.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_report_handler.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_report_object.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_transaction.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_phase.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_domain.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_bottomup_phase.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_topdown_phase.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_task_phase.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_common_phases.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_runtime_phases.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_component.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_root.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_component.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_objection.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_heartbeat.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_globals.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_cmdline_processor.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_traversal.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_base.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/uvm_pkg.sv'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/dap/uvm_dap.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/dap/uvm_set_get_dap_base.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/dap/uvm_dap.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/dap/uvm_simple_lock_dap.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/dap/uvm_dap.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/dap/uvm_get_to_lock_dap.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/dap/uvm_dap.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/dap/uvm_set_before_get_dap.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/dap/uvm_dap.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/uvm_pkg.sv'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm1/uvm_tlm.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm1/uvm_tlm_ifs.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm1/uvm_tlm.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm1/uvm_sqr_ifs.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm1/uvm_tlm.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_port_base.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm1/uvm_tlm.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm1/uvm_tlm_imps.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm1/uvm_tlm.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm1/uvm_imps.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm1/uvm_tlm.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm1/uvm_ports.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm1/uvm_tlm.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm1/uvm_exports.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm1/uvm_tlm.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm1/uvm_analysis_port.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm1/uvm_tlm.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm1/uvm_tlm_fifo_base.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm1/uvm_tlm.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm1/uvm_tlm_fifos.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm1/uvm_tlm.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm1/uvm_tlm_req_rsp.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm1/uvm_tlm.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm1/uvm_sqr_connections.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm1/uvm_tlm.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/uvm_pkg.sv'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/comps/uvm_comps.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/comps/uvm_pair.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/comps/uvm_comps.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/comps/uvm_policies.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/comps/uvm_comps.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/comps/uvm_in_order_comparator.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/comps/uvm_comps.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/comps/uvm_algorithmic_comparator.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/comps/uvm_comps.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/comps/uvm_random_stimulus.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/comps/uvm_comps.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/comps/uvm_subscriber.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/comps/uvm_comps.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/comps/uvm_monitor.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/comps/uvm_comps.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/comps/uvm_driver.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/comps/uvm_comps.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/comps/uvm_push_driver.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/comps/uvm_comps.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/comps/uvm_scoreboard.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/comps/uvm_comps.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/comps/uvm_agent.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/comps/uvm_comps.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/comps/uvm_env.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/comps/uvm_comps.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/comps/uvm_test.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/comps/uvm_comps.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/uvm_pkg.sv'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/seq/uvm_seq.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/seq/uvm_sequence_item.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/seq/uvm_seq.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/seq/uvm_sequencer_base.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/seq/uvm_seq.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/seq/uvm_sequencer_analysis_fifo.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/seq/uvm_seq.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/seq/uvm_sequencer_param_base.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/seq/uvm_seq.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/seq/uvm_sequencer.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/seq/uvm_seq.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/seq/uvm_push_sequencer.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/seq/uvm_seq.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/seq/uvm_sequence_base.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/seq/uvm_seq.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/seq/uvm_sequence.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/seq/uvm_seq.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/seq/uvm_sequence_library.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/seq/uvm_seq.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/seq/uvm_sequence_builtin.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/seq/uvm_seq.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/uvm_pkg.sv'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm2/uvm_tlm2.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm2/uvm_tlm2_defines.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm2/uvm_tlm2.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm2/uvm_tlm2_time.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm2/uvm_tlm2.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm2/uvm_tlm2_generic_payload.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm2/uvm_tlm2.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm2/uvm_tlm2_ifs.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm2/uvm_tlm2.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm2/uvm_tlm2_imps.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm2/uvm_tlm2.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm2/uvm_tlm2_ports.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm2/uvm_tlm2.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm2/uvm_tlm2_exports.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm2/uvm_tlm2.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm2/uvm_tlm2_sockets_base.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm2/uvm_tlm2.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm2/uvm_tlm2_sockets.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/tlm2/uvm_tlm2.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/uvm_pkg.sv'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_model.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_item.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_model.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_adapter.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_model.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_predictor.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_model.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_sequence.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_model.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_cbs.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_model.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_backdoor.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_model.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_field.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_model.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_vreg_field.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_model.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_model.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_indirect.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_model.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_fifo.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_model.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_file.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_model.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_mem_mam.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_model.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_vreg.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_model.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_mem.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_model.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_map.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_model.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_block.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_model.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/sequences/uvm_reg_hw_reset_seq.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_model.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/sequences/uvm_reg_bit_bash_seq.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_model.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/sequences/uvm_mem_walk_seq.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_model.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/sequences/uvm_mem_access_seq.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_model.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/sequences/uvm_reg_access_seq.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_model.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/sequences/uvm_reg_mem_shared_access_seq.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_model.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/sequences/uvm_reg_mem_built_in_seq.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_model.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/sequences/uvm_reg_mem_hdl_paths_seq.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_model.svh'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/snps_uvm_reg_bank.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/reg/uvm_reg_model.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/uvm_pkg.sv'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/vcs/vcs_uvm_alt.sv'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/uvm_pkg.sv'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/uvm.sv'.
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/vcs/snps_reg.svh'.
+Back to file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/uvm.sv'.
+Parsing design file 'design.sv'
+Parsing design file 'testbench.sv'
+Parsing included file '/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/uvm_macros.svh'.
+Back to file 'testbench.sv'.
+
+Note-[SV-LCM-PPWI] Package previously wildcard imported
+testbench.sv, 2
+$unit
+  Package 'uvm_pkg' already wildcard imported. 
+  Ignoring uvm_pkg::*
+  See the SystemVerilog LRM(1800-2005), section 19.2.1.
+
+Top Level Modules:
+       top
+TimeScale is 1 ns / 1 ns
+Starting vcs inline pass...
+6 modules and 0 UDP read.
+recompiling package vcs_paramclassrepository
+recompiling package _vcs_DPI_package
+recompiling package uvm_pkg
+recompiling module spi_master
+recompiling module spi_if
+recompiling module top
+All of 6 modules done
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+/bin/sh: line 1: cmp: command not found
+g++ -w  -pipe -fPIC -DVCS -O -I/apps/vcsmx/vcs/X-2025.06-SP1/include     -c /apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/dpi/uvm_dpi.cc
+gcc  -w  -pipe -fPIC -DVCS -O -I/apps/vcsmx/vcs/X-2025.06-SP1/include    -fPIC -c -o uM9F1_0x2aB.o uM9F1_0x2aB.c
+if [ -x ../simv ]; then chmod a-x ../simv; fi
+g++  -o ../simv      -rdynamic  -Wl,-rpath='$ORIGIN'/simv.daidir -Wl,-rpath=./simv.daidir -Wl,-rpath=/apps/vcsmx/vcs/X-2025.06-SP1/linux64/lib -L/apps/vcsmx/vcs/X-2025.06-SP1/linux64/lib  -Wl,-rpath-link=./  uvm_dpi.o   objs/amcQw_d.o  _361_archive_1.so  SIM_l.o   uM9F1_0x2aB.o   rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o            -lvirsim -lerrorinf -lsnpsmalloc -lvfs      -lvcsnew -ldistsimclient -lsimprofile -luclinative /apps/vcsmx/vcs/X-2025.06-SP1/linux64/lib/vcs_tls.o   -Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive      ./../simv.daidir/vc_hdrs.o    /apps/vcsmx/vcs/X-2025.06-SP1/linux64/lib/vcs_save_restore_new.o -ldl  -lc -lm -lpthread -ldl 
+../simv up to date
+CPU time: 15.642 seconds to compile + .815 seconds to elab + 1.327 seconds to link
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06-SP1_Full64; Runtime version X-2025.06-SP1_Full64;  Dec 17 12:03 2026
+UVM_INFO /apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_root.svh(407) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2.Synopsys
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO @ 0: reporter [RNTST] Running test spi_test...
+UVM_INFO testbench.sv(402) @ 0: uvm_test_top.env.slave_agent.drv [SPI_SLAVE_DRIVER] Slave response = a5
+UVM_INFO testbench.sv(263) @ 0: uvm_test_top.env.master_agent.drv [SPI_DRIVER] Driving transaction: RESET=0 START=1 DATA_IN=00
+UVM_INFO testbench.sv(541) @ 15: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N LOW - SPI transaction started
+UVM_INFO testbench.sv(314) @ 175: uvm_test_top.env.master_agent.drv [SPI_DRIVER] DUT completed transaction DATA_IN=00 DATA_OUT=a5
+UVM_INFO testbench.sv(797) @ 175: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SLAVE EXPECTED MISO=a5
+UVM_INFO testbench.sv(613) @ 175: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N HIGH - SPI transaction finished
+UVM_INFO testbench.sv(654) @ 175: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SCLK COUNT CHECK PASSED: 8 edges
+UVM_INFO testbench.sv(667) @ 175: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SPI TRANSACTION: TX=00 MOSI=00 MISO=a5 DATA_OUT=a5
+UVM_INFO testbench.sv(768) @ 175: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MASTER: TX=00 MOSI=00 MISO=a5 DATA_OUT=a5
+UVM_INFO testbench.sv(839) @ 175: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(846) @ 175: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] Checking SPI transaction
+UVM_INFO testbench.sv(873) @ 175: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MOSI CHECK PASSED: 00
+UVM_INFO testbench.sv(906) @ 175: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MISO CHECK PASSED: a5
+UVM_INFO testbench.sv(939) @ 175: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] DATA_OUT CHECK PASSED: a5
+UVM_INFO testbench.sv(993) @ 175: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SPI TRANSACTION PASSED: TX=00 RX=a5
+UVM_INFO testbench.sv(1021) @ 175: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(402) @ 175: uvm_test_top.env.slave_agent.drv [SPI_SLAVE_DRIVER] Slave response = 5a
+UVM_INFO testbench.sv(263) @ 175: uvm_test_top.env.master_agent.drv [SPI_DRIVER] Driving transaction: RESET=0 START=1 DATA_IN=ff
+UVM_INFO testbench.sv(541) @ 185: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N LOW - SPI transaction started
+UVM_INFO testbench.sv(314) @ 345: uvm_test_top.env.master_agent.drv [SPI_DRIVER] DUT completed transaction DATA_IN=ff DATA_OUT=5a
+UVM_INFO testbench.sv(797) @ 345: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SLAVE EXPECTED MISO=5a
+UVM_INFO testbench.sv(613) @ 345: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N HIGH - SPI transaction finished
+UVM_INFO testbench.sv(654) @ 345: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SCLK COUNT CHECK PASSED: 8 edges
+UVM_INFO testbench.sv(667) @ 345: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SPI TRANSACTION: TX=ff MOSI=ff MISO=5a DATA_OUT=5a
+UVM_INFO testbench.sv(768) @ 345: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MASTER: TX=ff MOSI=ff MISO=5a DATA_OUT=5a
+UVM_INFO testbench.sv(839) @ 345: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(846) @ 345: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] Checking SPI transaction
+UVM_INFO testbench.sv(873) @ 345: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MOSI CHECK PASSED: ff
+UVM_INFO testbench.sv(906) @ 345: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MISO CHECK PASSED: 5a
+UVM_INFO testbench.sv(939) @ 345: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] DATA_OUT CHECK PASSED: 5a
+UVM_INFO testbench.sv(993) @ 345: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SPI TRANSACTION PASSED: TX=ff RX=5a
+UVM_INFO testbench.sv(1021) @ 345: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(402) @ 345: uvm_test_top.env.slave_agent.drv [SPI_SLAVE_DRIVER] Slave response = ff
+UVM_INFO testbench.sv(263) @ 345: uvm_test_top.env.master_agent.drv [SPI_DRIVER] Driving transaction: RESET=0 START=1 DATA_IN=20
+UVM_INFO testbench.sv(541) @ 355: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N LOW - SPI transaction started
+UVM_INFO testbench.sv(314) @ 515: uvm_test_top.env.master_agent.drv [SPI_DRIVER] DUT completed transaction DATA_IN=20 DATA_OUT=ff
+UVM_INFO testbench.sv(797) @ 515: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SLAVE EXPECTED MISO=ff
+UVM_INFO testbench.sv(613) @ 515: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N HIGH - SPI transaction finished
+UVM_INFO testbench.sv(654) @ 515: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SCLK COUNT CHECK PASSED: 8 edges
+UVM_INFO testbench.sv(667) @ 515: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SPI TRANSACTION: TX=20 MOSI=20 MISO=ff DATA_OUT=ff
+UVM_INFO testbench.sv(768) @ 515: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MASTER: TX=20 MOSI=20 MISO=ff DATA_OUT=ff
+UVM_INFO testbench.sv(839) @ 515: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(846) @ 515: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] Checking SPI transaction
+UVM_INFO testbench.sv(873) @ 515: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MOSI CHECK PASSED: 20
+UVM_INFO testbench.sv(906) @ 515: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MISO CHECK PASSED: ff
+UVM_INFO testbench.sv(939) @ 515: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] DATA_OUT CHECK PASSED: ff
+UVM_INFO testbench.sv(993) @ 515: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SPI TRANSACTION PASSED: TX=20 RX=ff
+UVM_INFO testbench.sv(1021) @ 515: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(402) @ 515: uvm_test_top.env.slave_agent.drv [SPI_SLAVE_DRIVER] Slave response = 00
+UVM_INFO testbench.sv(263) @ 515: uvm_test_top.env.master_agent.drv [SPI_DRIVER] Driving transaction: RESET=0 START=1 DATA_IN=00
+UVM_INFO testbench.sv(541) @ 525: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N LOW - SPI transaction started
+UVM_INFO testbench.sv(314) @ 685: uvm_test_top.env.master_agent.drv [SPI_DRIVER] DUT completed transaction DATA_IN=00 DATA_OUT=00
+UVM_INFO testbench.sv(797) @ 685: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SLAVE EXPECTED MISO=00
+UVM_INFO testbench.sv(613) @ 685: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N HIGH - SPI transaction finished
+UVM_INFO testbench.sv(654) @ 685: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SCLK COUNT CHECK PASSED: 8 edges
+UVM_INFO testbench.sv(667) @ 685: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SPI TRANSACTION: TX=00 MOSI=00 MISO=00 DATA_OUT=00
+UVM_INFO testbench.sv(768) @ 685: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MASTER: TX=00 MOSI=00 MISO=00 DATA_OUT=00
+UVM_INFO testbench.sv(839) @ 685: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(846) @ 685: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] Checking SPI transaction
+UVM_INFO testbench.sv(873) @ 685: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MOSI CHECK PASSED: 00
+UVM_INFO testbench.sv(906) @ 685: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MISO CHECK PASSED: 00
+UVM_INFO testbench.sv(939) @ 685: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] DATA_OUT CHECK PASSED: 00
+UVM_INFO testbench.sv(993) @ 685: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SPI TRANSACTION PASSED: TX=00 RX=00
+UVM_INFO testbench.sv(1021) @ 685: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(402) @ 685: uvm_test_top.env.slave_agent.drv [SPI_SLAVE_DRIVER] Slave response = 20
+UVM_INFO testbench.sv(263) @ 685: uvm_test_top.env.master_agent.drv [SPI_DRIVER] Driving transaction: RESET=0 START=1 DATA_IN=ff
+UVM_INFO testbench.sv(541) @ 695: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N LOW - SPI transaction started
+UVM_INFO testbench.sv(314) @ 855: uvm_test_top.env.master_agent.drv [SPI_DRIVER] DUT completed transaction DATA_IN=ff DATA_OUT=20
+UVM_INFO testbench.sv(797) @ 855: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SLAVE EXPECTED MISO=20
+UVM_INFO testbench.sv(613) @ 855: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N HIGH - SPI transaction finished
+UVM_INFO testbench.sv(654) @ 855: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SCLK COUNT CHECK PASSED: 8 edges
+UVM_INFO testbench.sv(667) @ 855: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SPI TRANSACTION: TX=ff MOSI=ff MISO=20 DATA_OUT=20
+UVM_INFO testbench.sv(768) @ 855: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MASTER: TX=ff MOSI=ff MISO=20 DATA_OUT=20
+UVM_INFO testbench.sv(839) @ 855: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(846) @ 855: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] Checking SPI transaction
+UVM_INFO testbench.sv(873) @ 855: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MOSI CHECK PASSED: ff
+UVM_INFO testbench.sv(906) @ 855: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MISO CHECK PASSED: 20
+UVM_INFO testbench.sv(939) @ 855: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] DATA_OUT CHECK PASSED: 20
+UVM_INFO testbench.sv(993) @ 855: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SPI TRANSACTION PASSED: TX=ff RX=20
+UVM_INFO testbench.sv(1021) @ 855: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(402) @ 855: uvm_test_top.env.slave_agent.drv [SPI_SLAVE_DRIVER] Slave response = e0
+UVM_INFO testbench.sv(263) @ 855: uvm_test_top.env.master_agent.drv [SPI_DRIVER] Driving transaction: RESET=0 START=1 DATA_IN=e0
+UVM_INFO testbench.sv(541) @ 865: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N LOW - SPI transaction started
+UVM_INFO testbench.sv(314) @ 1025: uvm_test_top.env.master_agent.drv [SPI_DRIVER] DUT completed transaction DATA_IN=e0 DATA_OUT=e0
+UVM_INFO testbench.sv(797) @ 1025: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SLAVE EXPECTED MISO=e0
+UVM_INFO testbench.sv(613) @ 1025: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N HIGH - SPI transaction finished
+UVM_INFO testbench.sv(654) @ 1025: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SCLK COUNT CHECK PASSED: 8 edges
+UVM_INFO testbench.sv(667) @ 1025: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SPI TRANSACTION: TX=e0 MOSI=e0 MISO=e0 DATA_OUT=e0
+UVM_INFO testbench.sv(768) @ 1025: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MASTER: TX=e0 MOSI=e0 MISO=e0 DATA_OUT=e0
+UVM_INFO testbench.sv(839) @ 1025: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(846) @ 1025: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] Checking SPI transaction
+UVM_INFO testbench.sv(873) @ 1025: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MOSI CHECK PASSED: e0
+UVM_INFO testbench.sv(906) @ 1025: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MISO CHECK PASSED: e0
+UVM_INFO testbench.sv(939) @ 1025: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] DATA_OUT CHECK PASSED: e0
+UVM_INFO testbench.sv(993) @ 1025: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SPI TRANSACTION PASSED: TX=e0 RX=e0
+UVM_INFO testbench.sv(1021) @ 1025: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(402) @ 1025: uvm_test_top.env.slave_agent.drv [SPI_SLAVE_DRIVER] Slave response = a5
+UVM_INFO testbench.sv(263) @ 1025: uvm_test_top.env.master_agent.drv [SPI_DRIVER] Driving transaction: RESET=0 START=1 DATA_IN=e0
+UVM_INFO testbench.sv(541) @ 1035: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N LOW - SPI transaction started
+UVM_INFO testbench.sv(314) @ 1195: uvm_test_top.env.master_agent.drv [SPI_DRIVER] DUT completed transaction DATA_IN=e0 DATA_OUT=a5
+UVM_INFO testbench.sv(797) @ 1195: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SLAVE EXPECTED MISO=a5
+UVM_INFO testbench.sv(613) @ 1195: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N HIGH - SPI transaction finished
+UVM_INFO testbench.sv(654) @ 1195: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SCLK COUNT CHECK PASSED: 8 edges
+UVM_INFO testbench.sv(667) @ 1195: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SPI TRANSACTION: TX=e0 MOSI=e0 MISO=a5 DATA_OUT=a5
+UVM_INFO testbench.sv(768) @ 1195: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MASTER: TX=e0 MOSI=e0 MISO=a5 DATA_OUT=a5
+UVM_INFO testbench.sv(839) @ 1195: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(846) @ 1195: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] Checking SPI transaction
+UVM_INFO testbench.sv(873) @ 1195: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MOSI CHECK PASSED: e0
+UVM_INFO testbench.sv(906) @ 1195: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MISO CHECK PASSED: a5
+UVM_INFO testbench.sv(939) @ 1195: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] DATA_OUT CHECK PASSED: a5
+UVM_INFO testbench.sv(993) @ 1195: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SPI TRANSACTION PASSED: TX=e0 RX=a5
+UVM_INFO testbench.sv(1021) @ 1195: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(402) @ 1195: uvm_test_top.env.slave_agent.drv [SPI_SLAVE_DRIVER] Slave response = 5a
+UVM_INFO testbench.sv(263) @ 1195: uvm_test_top.env.master_agent.drv [SPI_DRIVER] Driving transaction: RESET=0 START=1 DATA_IN=00
+UVM_INFO testbench.sv(541) @ 1205: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N LOW - SPI transaction started
+UVM_INFO testbench.sv(314) @ 1365: uvm_test_top.env.master_agent.drv [SPI_DRIVER] DUT completed transaction DATA_IN=00 DATA_OUT=5a
+UVM_INFO testbench.sv(797) @ 1365: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SLAVE EXPECTED MISO=5a
+UVM_INFO testbench.sv(613) @ 1365: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N HIGH - SPI transaction finished
+UVM_INFO testbench.sv(654) @ 1365: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SCLK COUNT CHECK PASSED: 8 edges
+UVM_INFO testbench.sv(667) @ 1365: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SPI TRANSACTION: TX=00 MOSI=00 MISO=5a DATA_OUT=5a
+UVM_INFO testbench.sv(768) @ 1365: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MASTER: TX=00 MOSI=00 MISO=5a DATA_OUT=5a
+UVM_INFO testbench.sv(839) @ 1365: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(846) @ 1365: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] Checking SPI transaction
+UVM_INFO testbench.sv(873) @ 1365: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MOSI CHECK PASSED: 00
+UVM_INFO testbench.sv(906) @ 1365: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MISO CHECK PASSED: 5a
+UVM_INFO testbench.sv(939) @ 1365: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] DATA_OUT CHECK PASSED: 5a
+UVM_INFO testbench.sv(993) @ 1365: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SPI TRANSACTION PASSED: TX=00 RX=5a
+UVM_INFO testbench.sv(1021) @ 1365: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(402) @ 1365: uvm_test_top.env.slave_agent.drv [SPI_SLAVE_DRIVER] Slave response = ff
+UVM_INFO testbench.sv(263) @ 1365: uvm_test_top.env.master_agent.drv [SPI_DRIVER] Driving transaction: RESET=0 START=1 DATA_IN=00
+UVM_INFO testbench.sv(541) @ 1375: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N LOW - SPI transaction started
+UVM_INFO testbench.sv(314) @ 1535: uvm_test_top.env.master_agent.drv [SPI_DRIVER] DUT completed transaction DATA_IN=00 DATA_OUT=ff
+UVM_INFO testbench.sv(797) @ 1535: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SLAVE EXPECTED MISO=ff
+UVM_INFO testbench.sv(613) @ 1535: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N HIGH - SPI transaction finished
+UVM_INFO testbench.sv(654) @ 1535: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SCLK COUNT CHECK PASSED: 8 edges
+UVM_INFO testbench.sv(667) @ 1535: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SPI TRANSACTION: TX=00 MOSI=00 MISO=ff DATA_OUT=ff
+UVM_INFO testbench.sv(768) @ 1535: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MASTER: TX=00 MOSI=00 MISO=ff DATA_OUT=ff
+UVM_INFO testbench.sv(839) @ 1535: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(846) @ 1535: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] Checking SPI transaction
+UVM_INFO testbench.sv(873) @ 1535: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MOSI CHECK PASSED: 00
+UVM_INFO testbench.sv(906) @ 1535: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MISO CHECK PASSED: ff
+UVM_INFO testbench.sv(939) @ 1535: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] DATA_OUT CHECK PASSED: ff
+UVM_INFO testbench.sv(993) @ 1535: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SPI TRANSACTION PASSED: TX=00 RX=ff
+UVM_INFO testbench.sv(1021) @ 1535: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(402) @ 1535: uvm_test_top.env.slave_agent.drv [SPI_SLAVE_DRIVER] Slave response = 00
+UVM_INFO testbench.sv(263) @ 1535: uvm_test_top.env.master_agent.drv [SPI_DRIVER] Driving transaction: RESET=0 START=1 DATA_IN=20
+UVM_INFO testbench.sv(541) @ 1545: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N LOW - SPI transaction started
+UVM_INFO testbench.sv(314) @ 1705: uvm_test_top.env.master_agent.drv [SPI_DRIVER] DUT completed transaction DATA_IN=20 DATA_OUT=00
+UVM_INFO testbench.sv(797) @ 1705: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SLAVE EXPECTED MISO=00
+UVM_INFO testbench.sv(613) @ 1705: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N HIGH - SPI transaction finished
+UVM_INFO testbench.sv(654) @ 1705: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SCLK COUNT CHECK PASSED: 8 edges
+UVM_INFO testbench.sv(667) @ 1705: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SPI TRANSACTION: TX=20 MOSI=20 MISO=00 DATA_OUT=00
+UVM_INFO testbench.sv(768) @ 1705: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MASTER: TX=20 MOSI=20 MISO=00 DATA_OUT=00
+UVM_INFO testbench.sv(839) @ 1705: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(846) @ 1705: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] Checking SPI transaction
+UVM_INFO testbench.sv(873) @ 1705: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MOSI CHECK PASSED: 20
+UVM_INFO testbench.sv(906) @ 1705: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MISO CHECK PASSED: 00
+UVM_INFO testbench.sv(939) @ 1705: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] DATA_OUT CHECK PASSED: 00
+UVM_INFO testbench.sv(993) @ 1705: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SPI TRANSACTION PASSED: TX=20 RX=00
+UVM_INFO testbench.sv(1021) @ 1705: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(402) @ 1705: uvm_test_top.env.slave_agent.drv [SPI_SLAVE_DRIVER] Slave response = 20
+UVM_INFO testbench.sv(263) @ 1705: uvm_test_top.env.master_agent.drv [SPI_DRIVER] Driving transaction: RESET=0 START=1 DATA_IN=ff
+UVM_INFO testbench.sv(541) @ 1715: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N LOW - SPI transaction started
+UVM_INFO testbench.sv(314) @ 1875: uvm_test_top.env.master_agent.drv [SPI_DRIVER] DUT completed transaction DATA_IN=ff DATA_OUT=20
+UVM_INFO testbench.sv(797) @ 1875: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SLAVE EXPECTED MISO=20
+UVM_INFO testbench.sv(613) @ 1875: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N HIGH - SPI transaction finished
+UVM_INFO testbench.sv(654) @ 1875: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SCLK COUNT CHECK PASSED: 8 edges
+UVM_INFO testbench.sv(667) @ 1875: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SPI TRANSACTION: TX=ff MOSI=ff MISO=20 DATA_OUT=20
+UVM_INFO testbench.sv(768) @ 1875: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MASTER: TX=ff MOSI=ff MISO=20 DATA_OUT=20
+UVM_INFO testbench.sv(839) @ 1875: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(846) @ 1875: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] Checking SPI transaction
+UVM_INFO testbench.sv(873) @ 1875: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MOSI CHECK PASSED: ff
+UVM_INFO testbench.sv(906) @ 1875: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MISO CHECK PASSED: 20
+UVM_INFO testbench.sv(939) @ 1875: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] DATA_OUT CHECK PASSED: 20
+UVM_INFO testbench.sv(993) @ 1875: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SPI TRANSACTION PASSED: TX=ff RX=20
+UVM_INFO testbench.sv(1021) @ 1875: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(402) @ 1875: uvm_test_top.env.slave_agent.drv [SPI_SLAVE_DRIVER] Slave response = e0
+UVM_INFO testbench.sv(263) @ 1875: uvm_test_top.env.master_agent.drv [SPI_DRIVER] Driving transaction: RESET=0 START=1 DATA_IN=a5
+UVM_INFO testbench.sv(541) @ 1885: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N LOW - SPI transaction started
+UVM_INFO testbench.sv(314) @ 2045: uvm_test_top.env.master_agent.drv [SPI_DRIVER] DUT completed transaction DATA_IN=a5 DATA_OUT=e0
+UVM_INFO testbench.sv(797) @ 2045: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SLAVE EXPECTED MISO=e0
+UVM_INFO testbench.sv(613) @ 2045: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N HIGH - SPI transaction finished
+UVM_INFO testbench.sv(654) @ 2045: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SCLK COUNT CHECK PASSED: 8 edges
+UVM_INFO testbench.sv(667) @ 2045: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SPI TRANSACTION: TX=a5 MOSI=a5 MISO=e0 DATA_OUT=e0
+UVM_INFO testbench.sv(768) @ 2045: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MASTER: TX=a5 MOSI=a5 MISO=e0 DATA_OUT=e0
+UVM_INFO testbench.sv(839) @ 2045: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(846) @ 2045: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] Checking SPI transaction
+UVM_INFO testbench.sv(873) @ 2045: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MOSI CHECK PASSED: a5
+UVM_INFO testbench.sv(906) @ 2045: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MISO CHECK PASSED: e0
+UVM_INFO testbench.sv(939) @ 2045: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] DATA_OUT CHECK PASSED: e0
+UVM_INFO testbench.sv(993) @ 2045: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SPI TRANSACTION PASSED: TX=a5 RX=e0
+UVM_INFO testbench.sv(1021) @ 2045: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(402) @ 2045: uvm_test_top.env.slave_agent.drv [SPI_SLAVE_DRIVER] Slave response = a5
+UVM_INFO testbench.sv(263) @ 2045: uvm_test_top.env.master_agent.drv [SPI_DRIVER] Driving transaction: RESET=0 START=1 DATA_IN=a5
+UVM_INFO testbench.sv(541) @ 2055: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N LOW - SPI transaction started
+UVM_INFO testbench.sv(314) @ 2215: uvm_test_top.env.master_agent.drv [SPI_DRIVER] DUT completed transaction DATA_IN=a5 DATA_OUT=a5
+UVM_INFO testbench.sv(797) @ 2215: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SLAVE EXPECTED MISO=a5
+UVM_INFO testbench.sv(613) @ 2215: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N HIGH - SPI transaction finished
+UVM_INFO testbench.sv(654) @ 2215: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SCLK COUNT CHECK PASSED: 8 edges
+UVM_INFO testbench.sv(667) @ 2215: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SPI TRANSACTION: TX=a5 MOSI=a5 MISO=a5 DATA_OUT=a5
+UVM_INFO testbench.sv(768) @ 2215: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MASTER: TX=a5 MOSI=a5 MISO=a5 DATA_OUT=a5
+UVM_INFO testbench.sv(839) @ 2215: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(846) @ 2215: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] Checking SPI transaction
+UVM_INFO testbench.sv(873) @ 2215: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MOSI CHECK PASSED: a5
+UVM_INFO testbench.sv(906) @ 2215: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MISO CHECK PASSED: a5
+UVM_INFO testbench.sv(939) @ 2215: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] DATA_OUT CHECK PASSED: a5
+UVM_INFO testbench.sv(993) @ 2215: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SPI TRANSACTION PASSED: TX=a5 RX=a5
+UVM_INFO testbench.sv(1021) @ 2215: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(402) @ 2215: uvm_test_top.env.slave_agent.drv [SPI_SLAVE_DRIVER] Slave response = 5a
+UVM_INFO testbench.sv(263) @ 2215: uvm_test_top.env.master_agent.drv [SPI_DRIVER] Driving transaction: RESET=0 START=1 DATA_IN=e0
+UVM_INFO testbench.sv(541) @ 2225: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N LOW - SPI transaction started
+UVM_INFO testbench.sv(314) @ 2385: uvm_test_top.env.master_agent.drv [SPI_DRIVER] DUT completed transaction DATA_IN=e0 DATA_OUT=5a
+UVM_INFO testbench.sv(797) @ 2385: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SLAVE EXPECTED MISO=5a
+UVM_INFO testbench.sv(613) @ 2385: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N HIGH - SPI transaction finished
+UVM_INFO testbench.sv(654) @ 2385: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SCLK COUNT CHECK PASSED: 8 edges
+UVM_INFO testbench.sv(667) @ 2385: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SPI TRANSACTION: TX=e0 MOSI=e0 MISO=5a DATA_OUT=5a
+UVM_INFO testbench.sv(768) @ 2385: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MASTER: TX=e0 MOSI=e0 MISO=5a DATA_OUT=5a
+UVM_INFO testbench.sv(839) @ 2385: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(846) @ 2385: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] Checking SPI transaction
+UVM_INFO testbench.sv(873) @ 2385: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MOSI CHECK PASSED: e0
+UVM_INFO testbench.sv(906) @ 2385: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MISO CHECK PASSED: 5a
+UVM_INFO testbench.sv(939) @ 2385: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] DATA_OUT CHECK PASSED: 5a
+UVM_INFO testbench.sv(993) @ 2385: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SPI TRANSACTION PASSED: TX=e0 RX=5a
+UVM_INFO testbench.sv(1021) @ 2385: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(402) @ 2385: uvm_test_top.env.slave_agent.drv [SPI_SLAVE_DRIVER] Slave response = ff
+UVM_INFO testbench.sv(263) @ 2385: uvm_test_top.env.master_agent.drv [SPI_DRIVER] Driving transaction: RESET=0 START=1 DATA_IN=e0
+UVM_INFO testbench.sv(541) @ 2395: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N LOW - SPI transaction started
+UVM_INFO testbench.sv(314) @ 2555: uvm_test_top.env.master_agent.drv [SPI_DRIVER] DUT completed transaction DATA_IN=e0 DATA_OUT=ff
+UVM_INFO testbench.sv(797) @ 2555: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SLAVE EXPECTED MISO=ff
+UVM_INFO testbench.sv(613) @ 2555: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N HIGH - SPI transaction finished
+UVM_INFO testbench.sv(654) @ 2555: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SCLK COUNT CHECK PASSED: 8 edges
+UVM_INFO testbench.sv(667) @ 2555: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SPI TRANSACTION: TX=e0 MOSI=e0 MISO=ff DATA_OUT=ff
+UVM_INFO testbench.sv(768) @ 2555: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MASTER: TX=e0 MOSI=e0 MISO=ff DATA_OUT=ff
+UVM_INFO testbench.sv(839) @ 2555: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(846) @ 2555: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] Checking SPI transaction
+UVM_INFO testbench.sv(873) @ 2555: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MOSI CHECK PASSED: e0
+UVM_INFO testbench.sv(906) @ 2555: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MISO CHECK PASSED: ff
+UVM_INFO testbench.sv(939) @ 2555: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] DATA_OUT CHECK PASSED: ff
+UVM_INFO testbench.sv(993) @ 2555: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SPI TRANSACTION PASSED: TX=e0 RX=ff
+UVM_INFO testbench.sv(1021) @ 2555: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(402) @ 2555: uvm_test_top.env.slave_agent.drv [SPI_SLAVE_DRIVER] Slave response = 00
+UVM_INFO testbench.sv(263) @ 2555: uvm_test_top.env.master_agent.drv [SPI_DRIVER] Driving transaction: RESET=0 START=1 DATA_IN=ff
+UVM_INFO testbench.sv(541) @ 2565: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N LOW - SPI transaction started
+UVM_INFO testbench.sv(314) @ 2725: uvm_test_top.env.master_agent.drv [SPI_DRIVER] DUT completed transaction DATA_IN=ff DATA_OUT=00
+UVM_INFO testbench.sv(797) @ 2725: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SLAVE EXPECTED MISO=00
+UVM_INFO testbench.sv(613) @ 2725: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N HIGH - SPI transaction finished
+UVM_INFO testbench.sv(654) @ 2725: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SCLK COUNT CHECK PASSED: 8 edges
+UVM_INFO testbench.sv(667) @ 2725: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SPI TRANSACTION: TX=ff MOSI=ff MISO=00 DATA_OUT=00
+UVM_INFO testbench.sv(768) @ 2725: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MASTER: TX=ff MOSI=ff MISO=00 DATA_OUT=00
+UVM_INFO testbench.sv(839) @ 2725: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(846) @ 2725: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] Checking SPI transaction
+UVM_INFO testbench.sv(873) @ 2725: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MOSI CHECK PASSED: ff
+UVM_INFO testbench.sv(906) @ 2725: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MISO CHECK PASSED: 00
+UVM_INFO testbench.sv(939) @ 2725: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] DATA_OUT CHECK PASSED: 00
+UVM_INFO testbench.sv(993) @ 2725: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SPI TRANSACTION PASSED: TX=ff RX=00
+UVM_INFO testbench.sv(1021) @ 2725: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(402) @ 2725: uvm_test_top.env.slave_agent.drv [SPI_SLAVE_DRIVER] Slave response = 20
+UVM_INFO testbench.sv(263) @ 2725: uvm_test_top.env.master_agent.drv [SPI_DRIVER] Driving transaction: RESET=0 START=1 DATA_IN=a5
+UVM_INFO testbench.sv(541) @ 2735: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N LOW - SPI transaction started
+UVM_INFO testbench.sv(314) @ 2895: uvm_test_top.env.master_agent.drv [SPI_DRIVER] DUT completed transaction DATA_IN=a5 DATA_OUT=20
+UVM_INFO testbench.sv(797) @ 2895: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SLAVE EXPECTED MISO=20
+UVM_INFO testbench.sv(613) @ 2895: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N HIGH - SPI transaction finished
+UVM_INFO testbench.sv(654) @ 2895: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SCLK COUNT CHECK PASSED: 8 edges
+UVM_INFO testbench.sv(667) @ 2895: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SPI TRANSACTION: TX=a5 MOSI=a5 MISO=20 DATA_OUT=20
+UVM_INFO testbench.sv(768) @ 2895: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MASTER: TX=a5 MOSI=a5 MISO=20 DATA_OUT=20
+UVM_INFO testbench.sv(839) @ 2895: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(846) @ 2895: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] Checking SPI transaction
+UVM_INFO testbench.sv(873) @ 2895: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MOSI CHECK PASSED: a5
+UVM_INFO testbench.sv(906) @ 2895: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MISO CHECK PASSED: 20
+UVM_INFO testbench.sv(939) @ 2895: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] DATA_OUT CHECK PASSED: 20
+UVM_INFO testbench.sv(993) @ 2895: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SPI TRANSACTION PASSED: TX=a5 RX=20
+UVM_INFO testbench.sv(1021) @ 2895: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(402) @ 2895: uvm_test_top.env.slave_agent.drv [SPI_SLAVE_DRIVER] Slave response = e0
+UVM_INFO testbench.sv(263) @ 2895: uvm_test_top.env.master_agent.drv [SPI_DRIVER] Driving transaction: RESET=0 START=1 DATA_IN=e0
+UVM_INFO testbench.sv(541) @ 2905: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N LOW - SPI transaction started
+UVM_INFO testbench.sv(314) @ 3065: uvm_test_top.env.master_agent.drv [SPI_DRIVER] DUT completed transaction DATA_IN=e0 DATA_OUT=e0
+UVM_INFO testbench.sv(797) @ 3065: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SLAVE EXPECTED MISO=e0
+UVM_INFO testbench.sv(613) @ 3065: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N HIGH - SPI transaction finished
+UVM_INFO testbench.sv(654) @ 3065: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SCLK COUNT CHECK PASSED: 8 edges
+UVM_INFO testbench.sv(667) @ 3065: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SPI TRANSACTION: TX=e0 MOSI=e0 MISO=e0 DATA_OUT=e0
+UVM_INFO testbench.sv(768) @ 3065: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MASTER: TX=e0 MOSI=e0 MISO=e0 DATA_OUT=e0
+UVM_INFO testbench.sv(839) @ 3065: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(846) @ 3065: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] Checking SPI transaction
+UVM_INFO testbench.sv(873) @ 3065: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MOSI CHECK PASSED: e0
+UVM_INFO testbench.sv(906) @ 3065: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MISO CHECK PASSED: e0
+UVM_INFO testbench.sv(939) @ 3065: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] DATA_OUT CHECK PASSED: e0
+UVM_INFO testbench.sv(993) @ 3065: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SPI TRANSACTION PASSED: TX=e0 RX=e0
+UVM_INFO testbench.sv(1021) @ 3065: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(402) @ 3065: uvm_test_top.env.slave_agent.drv [SPI_SLAVE_DRIVER] Slave response = a5
+UVM_INFO testbench.sv(263) @ 3065: uvm_test_top.env.master_agent.drv [SPI_DRIVER] Driving transaction: RESET=0 START=1 DATA_IN=20
+UVM_INFO testbench.sv(541) @ 3075: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N LOW - SPI transaction started
+UVM_INFO testbench.sv(314) @ 3235: uvm_test_top.env.master_agent.drv [SPI_DRIVER] DUT completed transaction DATA_IN=20 DATA_OUT=a5
+UVM_INFO testbench.sv(797) @ 3235: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SLAVE EXPECTED MISO=a5
+UVM_INFO testbench.sv(613) @ 3235: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N HIGH - SPI transaction finished
+UVM_INFO testbench.sv(654) @ 3235: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SCLK COUNT CHECK PASSED: 8 edges
+UVM_INFO testbench.sv(667) @ 3235: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SPI TRANSACTION: TX=20 MOSI=20 MISO=a5 DATA_OUT=a5
+UVM_INFO testbench.sv(768) @ 3235: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MASTER: TX=20 MOSI=20 MISO=a5 DATA_OUT=a5
+UVM_INFO testbench.sv(839) @ 3235: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(846) @ 3235: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] Checking SPI transaction
+UVM_INFO testbench.sv(873) @ 3235: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MOSI CHECK PASSED: 20
+UVM_INFO testbench.sv(906) @ 3235: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MISO CHECK PASSED: a5
+UVM_INFO testbench.sv(939) @ 3235: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] DATA_OUT CHECK PASSED: a5
+UVM_INFO testbench.sv(993) @ 3235: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SPI TRANSACTION PASSED: TX=20 RX=a5
+UVM_INFO testbench.sv(1021) @ 3235: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(402) @ 3235: uvm_test_top.env.slave_agent.drv [SPI_SLAVE_DRIVER] Slave response = 5a
+UVM_INFO testbench.sv(263) @ 3235: uvm_test_top.env.master_agent.drv [SPI_DRIVER] Driving transaction: RESET=0 START=1 DATA_IN=e0
+UVM_INFO testbench.sv(541) @ 3245: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N LOW - SPI transaction started
+UVM_INFO testbench.sv(314) @ 3405: uvm_test_top.env.master_agent.drv [SPI_DRIVER] DUT completed transaction DATA_IN=e0 DATA_OUT=5a
+UVM_INFO testbench.sv(797) @ 3405: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SLAVE EXPECTED MISO=5a
+UVM_INFO testbench.sv(613) @ 3405: uvm_test_top.env.master_agent.mon [SPI_MONITOR] CS_N HIGH - SPI transaction finished
+UVM_INFO testbench.sv(654) @ 3405: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SCLK COUNT CHECK PASSED: 8 edges
+UVM_INFO testbench.sv(667) @ 3405: uvm_test_top.env.master_agent.mon [SPI_MONITOR] SPI TRANSACTION: TX=e0 MOSI=e0 MISO=5a DATA_OUT=5a
+UVM_INFO testbench.sv(768) @ 3405: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MASTER: TX=e0 MOSI=e0 MISO=5a DATA_OUT=5a
+UVM_INFO testbench.sv(839) @ 3405: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(846) @ 3405: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] Checking SPI transaction
+UVM_INFO testbench.sv(873) @ 3405: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MOSI CHECK PASSED: e0
+UVM_INFO testbench.sv(906) @ 3405: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MISO CHECK PASSED: 5a
+UVM_INFO testbench.sv(939) @ 3405: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] DATA_OUT CHECK PASSED: 5a
+UVM_INFO testbench.sv(993) @ 3405: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SPI TRANSACTION PASSED: TX=e0 RX=5a
+UVM_INFO testbench.sv(1021) @ 3405: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO /apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_objection.svh(1276) @ 3405: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO testbench.sv(1302) @ 3405: uvm_test_top.env.coverage [SPI_COVERAGE] SPI Functional Coverage = 96.92%
+UVM_INFO testbench.sv(1039) @ 3405: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO testbench.sv(1045) @ 3405: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] MASTER TRANSACTIONS = 20
+UVM_INFO testbench.sv(1054) @ 3405: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] SLAVE TRANSACTIONS  = 20
+UVM_INFO testbench.sv(1063) @ 3405: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] PASSED              = 20
+UVM_INFO testbench.sv(1072) @ 3405: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] FAILED              = 0
+UVM_INFO testbench.sv(1081) @ 3405: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] UNMATCHED MASTER    = 0
+UVM_INFO testbench.sv(1090) @ 3405: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] UNMATCHED SLAVE     = 0
+UVM_INFO testbench.sv(1105) @ 3405: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ========== SPI SCOREBOARD PASSED ==========
+UVM_INFO testbench.sv(1122) @ 3405: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ============================================
+UVM_INFO /apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_report_server.svh(904) @ 3405: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :  333
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[RNTST]     1
+[SPI_COVERAGE]     1
+[SPI_DRIVER]    40
+[SPI_MONITOR]    80
+[SPI_SCOREBOARD]   189
+[SPI_SLAVE_DRIVER]    20
+[TEST_DONE]     1
+[UVM/RELNOTES]     1
+
+$finish called from file "/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_root.svh", line 532.
+$finish at simulation time                 3405
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 3405 ns
+CPU Time:      0.650 seconds;       Data structure size:   0.3Mb
+Thu Dec 17 12:03:31 2026
+Done

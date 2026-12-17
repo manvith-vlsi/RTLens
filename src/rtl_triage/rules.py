@@ -189,6 +189,17 @@ VCS_RULES: tuple[ClassificationRule, ...] = (
         confidence=Confidence.MEDIUM,
         provisional=False,
     ),
+    ClassificationRule(
+        rule_id="SPI_SCOREBOARD_PASS",
+        category=FindingCategory.TEST_RESULT,
+        severity=Severity.INFO,
+        description="SPI UVM scoreboard explicit pass summary banner (evidence only).",
+        pattern=re.compile(
+            r"\[SPI_SCOREBOARD\]\s*=*\s*SPI\s+SCOREBOARD\s+PASSED\s*=*"
+        ),
+        confidence=Confidence.MEDIUM,
+        provisional=False,
+    ),
     # --- Runner / harness exit-code line (e.g., EDA Playground wrapper) ---
     ClassificationRule(
         rule_id="RUNNER_EXIT_CODE",
@@ -213,6 +224,10 @@ _BENIGN_SUMMARY_PATTERNS: tuple[re.Pattern[str], ...] = (
     re.compile(r"^\s*UVM_(?:FATAL|ERROR|WARNING|INFO)\s*:\s*0\s*$"),
     re.compile(r"\b0\s+(?:errors?|warnings?|failures?|fatals?)\b", re.IGNORECASE),
     re.compile(r"\b(?:error|fail|warning)_(?:count|cnt|flag|en|mask|inj\w*)\b", re.IGNORECASE),
+    re.compile(
+        r"(?:^|[\s\]])(?:failed|failures?|errors?|fatals?|warnings?)\s*[:=]\s*0\s*$",
+        re.IGNORECASE,
+    ),
 )
 
 

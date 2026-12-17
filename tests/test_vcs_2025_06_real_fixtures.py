@@ -4,8 +4,10 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from rtl_triage.models import Confidence, FindingCategory, Severity
+from rtl_triage.models import Confidence, FindingCategory, RunStatus, Severity
 from rtl_triage.parsers import VcsLogParser
+from rtl_triage.spi import extract_spi_metrics
+from rtl_triage.status import evaluate_run_status
 
 REAL_VCS_DIR = Path(__file__).parent / "fixtures" / "vcs_2025_06"
 
@@ -123,5 +125,42 @@ def test_real_vcs_2025_06_runtime_fail_log_validation() -> None:
     assert any("$finish called from file" in m for m in result.completion_markers)
     assert any("V C S   S i m u l a t i o n   R e p o r t" in m for m in result.completion_markers)
     assert not hasattr(result, "status")
+
+
+def test_real_vcs_2025_06_spi_log_validation() -> None:
+    spi_log = REAL_VCS_DIR / "spi.log"
+    parsed = VcsLogParser().parse(spi_log)
+    result = evaluate_run_status(parsed)
+
+    assert parsed.metadata.simulator_name == "Synopsys VCS"
+    assert parsed.metadata.simulator_version == "X-2025.06-SP1_Full64"
+    assert parsed.metadata.sim_time == "3405 ns"
+    assert parsed.metadata.appears_complete is True
+    assert parsed.uvm_summary_counts == {
+        "UVM_INFO": 333,
+        "UVM_WARNING": 0,
+        "UVM_ERROR": 0,
+        "UVM_FATAL": 0,
+    }
+    assert parsed.unknown_messages == []
+
+    pass_markers = [f for f in parsed.findings if f.rule_id == "SPI_SCOREBOARD_PASS"]
+    assert len(pass_markers) == 1
+    assert pass_markers[0].provisional is False
+    assert pass_markers[0].confidence == Confidence.MEDIUM
+
+    assert result.status == RunStatus.PASS
+
+    spi_metrics = extract_spi_metrics(spi_log)
+    assert spi_metrics is not None
+    assert spi_metrics.master_transactions == 20
+    assert spi_metrics.slave_transactions == 20
+    assert spi_metrics.passed_transactions == 20
+    assert spi_metrics.failed_transactions == 0
+    assert spi_metrics.unmatched_master == 0
+    assert spi_metrics.unmatched_slave == 0
+    assert spi_metrics.functional_coverage_pct == 96.92
+    assert spi_metrics.scoreboard_passed_banner is True
+    assert spi_metrics.warnings == []
 
 

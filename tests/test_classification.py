@@ -74,3 +74,32 @@ def test_unrecognized_suspicious_line_is_preserved() -> None:
     assert unknown is not None
     assert unknown.line_number == 33
     assert unknown.raw_line == line
+
+
+def test_spi_zero_failed_counter_is_not_unknown_message() -> None:
+    line = "UVM_INFO testbench.sv(1072) @ 3405: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] FAILED              = 0"
+    findings, unknown = classify_line(line, "spi.log", 709)
+    assert findings == []
+    assert unknown is None
+
+
+def test_spi_nonzero_failed_counter_is_not_silently_ignored() -> None:
+    line = "UVM_INFO testbench.sv(1072) @ 3405: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] FAILED              = 3"
+    findings, unknown = classify_line(line, "spi.log", 709)
+    assert findings == []
+    assert unknown is not None
+    assert unknown.line_number == 709
+    assert "FAILED" in unknown.raw_line
+
+
+def test_spi_scoreboard_pass_marker_is_recognized() -> None:
+    line = "UVM_INFO testbench.sv(1105) @ 3405: uvm_test_top.env.scoreboard [SPI_SCOREBOARD] ========== SPI SCOREBOARD PASSED =========="
+    findings, unknown = classify_line(line, "spi.log", 712)
+    assert unknown is None
+    assert len(findings) == 1
+    f = findings[0]
+    assert f.rule_id == "SPI_SCOREBOARD_PASS"
+    assert f.category == FindingCategory.TEST_RESULT
+    assert f.severity == Severity.INFO
+    assert f.confidence == Confidence.MEDIUM
+    assert f.provisional is False
